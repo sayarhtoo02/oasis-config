@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-17T08:25:00Z",
-  "primary_sub_domain": "sub1.oasismm.site",
+  "updated_at": "2026-12-25T02:33:01Z",
+  "primary_sub_domain": "sub1.oasismm.top",
   "cdn_domains": [
-    "cdneu.oasismm.site"
+    "cdneu.oasismm.top"
   ],
   "direct_domains": [
-    "new.oasismm.site"
+    "new.oasismm.top"
   ],
   "fallback_vps_ips": [
     "132.243.30.52"
