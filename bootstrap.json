@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-25T02:33:01Z",
+  "schema_version": 2,
+  "updated_at": "2026-12-29T11:20:00Z",
   "primary_sub_domain": "sub1.oasismm.top",
   "cdn_domains": [
     "cdneu.oasismm.top"
@@ -10,6 +10,23 @@
   ],
   "fallback_vps_ips": [
     "132.243.30.52"
+  ],
+  "clean_ips": [
+    "141.101.122.60",
+    "104.25.35.251",
+    "162.159.130.62",
+    "104.25.40.77",
+    "104.25.211.92",
+    "104.17.37.177"
+  ],
+  "blocked_ips": [
+    "103.21.244.19",
+    "173.245.58.120",
+    "108.162.192.163",
+    "162.159.138.6",
+    "104.16.124.96",
+    "141.101.90.1",
+    "104.22.15.1"
   ],
   "proxy_secret": "oiJpsWL1hhY1bqx",
   "telegram_bot": "SrHtooHiddy_bot"
